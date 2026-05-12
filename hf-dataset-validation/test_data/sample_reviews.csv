@@ -1,0 +1,21 @@
+text,label,split
+"Excellent movie, loved it!",1,train
+"Terrible acting, waste of time.",0,train
+Great story and amazing visuals.,1,train
+Boring and too long.,0,train
+A masterpiece of cinema.,1,train
+Could have been better.,0,train
+Loved the characters and plot.,1,train
+Worst movie I've seen this year.,0,train
+Highly recommended for families.,1,train
+Disappointing ending.,0,train
+Fantastic performances by the cast.,1,train
+Not worth the ticket price.,0,train
+A true classic in the making.,1,train
+Poor script and direction.,0,train
+"Laughed and cried, perfect balance.",1,train
+Too many plot holes.,0,train
+Absolutely brilliant experience.,1,test
+Complete disaster from start to finish.,0,test
+"Surprisingly good, exceeded expectations.",1,test
+Mediocre at best.,0,test
